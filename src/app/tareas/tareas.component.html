@@ -7,9 +7,14 @@
     </header>    
 
     <ul>
+        @for (tarea of tareasUsuarioSeleccionado; track tarea.id)
+        {
+
         <li>
             <app-tarea />
         </li>
+
+        }
     </ul>
 </section>
 

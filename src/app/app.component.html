@@ -19,7 +19,9 @@
   </ul>
 
   @if(usuarioSeleccionado) {
-    <app-tareas [nombre] = "usuarioSeleccionado.nombre" />
+    <app-tareas 
+        [idUsuario] = "usuarioSeleccionado.id"
+        [nombre] = "usuarioSeleccionado.nombre" />
   } @else {
     <p id="textoCondicional">Seleccione un usuario de la lista</p>
   }
