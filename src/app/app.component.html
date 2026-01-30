@@ -1,0 +1,26 @@
+<app-encabezado />
+
+<main>
+  <ul id="usuarios">
+
+    @for ( usuario of usuarios; track usuario.id ) {
+
+      <li>
+        <app-usuario
+          [id]="usuario.id"
+          [avatar]="usuario.avatar"
+          [nombre]="usuario.nombre"
+          (seleccion)="alSeleccionarUsuario($event)"
+        />
+      </li>
+
+    }
+
+  </ul>
+
+  @if(usuarioSeleccionado) {
+    <app-tareas [nombre] = "usuarioSeleccionado.nombre" />
+  } @else {
+    <p id="textoCondicional">Seleccione un usuario de la lista</p>
+  }
+</main>
